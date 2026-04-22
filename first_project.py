@@ -1,2 +1,3 @@
 name = input()
-print ("Hello,world!")
+age = int(input())
+print ("Hello,", name)
